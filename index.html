@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe De Casa — Vijay Nagar, Indore</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">Cafe De Casa</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#visit">Visit</a></li>
+  </ul>
+  <a href="#visit" class="nav-cta">Reserve a Table</a>
+  <div class="hamburger" onclick="toggleMobileMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-img-container">
+    <img class="hero-img"
+      src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1800&q=80"
+      alt="Cafe De Casa atmosphere">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-tag">✦ Fine Dining Café · Vijay Nagar, Indore ✦</span>
+    <h1 class="hero-title">
+      Cafe De
+      <em>Casa</em>
+    </h1>
+    <p class="hero-subtitle">Where every meal is a story worth telling</p>
+    <div class="hero-divider"></div>
+    <div class="hero-actions">
+      <a href="#menu" class="btn-primary">Explore Menu</a>
+      <a href="tel:09926794001" class="btn-outline">+91 99267 94001</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- AMBIENCE STRIP -->
+<div class="ambience-strip">
+  <div class="strip-text">
+    Pan Asian &nbsp;·&nbsp; Indian Combo &nbsp;·&nbsp; Sandwiches &amp; Burgers &nbsp;·&nbsp; Desserts &nbsp;·&nbsp; Juices &amp; Beverages &nbsp;·&nbsp; Chaat &nbsp;·&nbsp; Breads &amp; Rice &nbsp;·&nbsp; Tandoori &nbsp;·&nbsp;
+    Pan Asian &nbsp;·&nbsp; Indian Combo &nbsp;·&nbsp; Sandwiches &amp; Burgers &nbsp;·&nbsp; Desserts &nbsp;·&nbsp; Juices &amp; Beverages &nbsp;·&nbsp; Chaat &nbsp;·&nbsp; Breads &amp; Rice &nbsp;·&nbsp; Tandoori &nbsp;·&nbsp;
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-text reveal-left">
+    <span class="section-label">✦ Our Story</span>
+    <h2 class="section-title">A Home <em>Away</em><br>from Home</h2>
+    <div class="gold-line"></div>
+    <p class="section-body">
+      Nestled in the heart of Vijay Nagar, Cafe De Casa is more than a restaurant — it's an experience crafted with passion. From sizzling Pan Asian delicacies to hearty Indian combos, our kitchen weaves together flavors that comfort the soul and excite the palate.
+    </p>
+    <p class="section-body" style="margin-top: 20px;">
+      Every dish is prepared with the finest ingredients, served in an ambience that blends warmth with elegance. Whether it's a casual bite or a special celebration, Casa is your table.
+    </p>
+    <div class="about-stats">
+      <div class="stat"><div class="stat-num">100+</div><div class="stat-label">Menu Items</div></div>
+      <div class="stat"><div class="stat-num">5★</div><div class="stat-label">Experience</div></div>
+      <div class="stat"><div class="stat-num">∞</div><div class="stat-label">Good Vibes</div></div>
+      <div class="stat"><div class="stat-num">3+</div><div class="stat-label">Cuisines</div></div>
+    </div>
+  </div>
+  <div class="about-visual reveal-right">
+    <div class="about-img-grid">
+      <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600&q=80" alt="food" class="span2" style="min-height:200px">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=80" alt="cafe" style="min-height:160px">
+      <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=400&q=80" alt="ambience" style="min-height:160px">
+    </div>
+    <div class="about-badge"><span>Casa</span><span>Since Ever</span></div>
+  </div>
+</section>
+
+<!-- FEATURED MENU SECTION -->
+<section class="menu-section" id="menu">
+  <div class="menu-header reveal">
+    <span class="section-label">✦ Our Offerings</span>
+    <h2 class="section-title">Curated <em>Flavours</em></h2>
+    <div class="gold-line" style="margin: 24px auto;"></div>
+  </div>
+
+  <div class="menu-tabs reveal">
+    <button class="tab-btn active" onclick="switchTab('featured', this)">Featured</button>
+    <button class="tab-btn" onclick="switchTab('panasian', this)">Pan Asian</button>
+    <button class="tab-btn" onclick="switchTab('indian', this)">Indian</button>
+    <button class="tab-btn" onclick="switchTab('burgers', this)">Burgers</button>
+    <button class="tab-btn" onclick="switchTab('desserts', this)">Desserts</button>
+  </div>
+
+  <div id="tab-featured" class="tab-content active">
+    <div class="menu-grid">
+      <div class="menu-card reveal">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600&q=80" alt="Crispy Corn">
+        <div class="menu-card-body">
+          <div class="menu-card-tag">Pan Asian · Starter</div>
+          <div class="menu-card-name">Crispy Corn</div>
+          <div class="menu-card-desc">Golden-fried corn kernels tossed in a tangy Asian glaze with green chillies</div>
+          <div class="menu-card-footer">
+            <div class="menu-price"><span>₹</span>260</div>
+            <div class="veg-badge"></div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card reveal" style="transition-delay:0.1s">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80" alt="Burger">
+        <div class="menu-card-body">
+          <div class="menu-card-tag">Burgers · Chef's Special</div>
+          <div class="menu-card-name">Cafe De Casa Burger</div>
+          <div class="menu-card-desc">Our signature creation — a multi-layered masterpiece the chef is proud of</div>
+          <div class="menu-card-footer">
+            <div class="menu-price"><span>₹</span>230</div>
+            <div class="veg-badge"></div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card reveal" style="transition-delay:0.2s">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&q=80" alt="Fried Rice">
+        <div class="menu-card-body">
+          <div class="menu-card-tag">Pan Asian · Rice</div>
+          <div class="menu-card-name">Burnt Garlic Fried Rice</div>
+          <div class="menu-card-desc">Aromatic rice wok-tossed with crispy garlic, veggies and a hint of soy</div>
+          <div class="menu-card-footer">
+            <div class="menu-price"><span>₹</span>295</div>
+            <div class="veg-badge"></div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card reveal" style="transition-delay:0.0s">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1606755456206-b25206cde27e?w=600&q=80" alt="Masala Tea">
+        <div class="menu-card-body">
+          <div class="menu-card-tag">Hot Beverages</div>
+          <div class="menu-card-name">Masala Tea</div>
+          <div class="menu-card-desc">Traditional Indian chai brewed with aromatic spices for a perfect cup</div>
+          <div class="menu-card-footer">
+            <div class="menu-price"><span>₹</span>85</div>
+            <div class="veg-badge"></div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card reveal" style="transition-delay:0.1s">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=600&q=80" alt="Gulab Jamun">
+        <div class="menu-card-body">
+          <div class="menu-card-tag">Desserts</div>
+          <div class="menu-card-name">Gulab Jamun</div>
+          <div class="menu-card-desc">Soft khoya dumplings soaked in rose-scented sugar syrup. Pure bliss.</div>
+          <div class="menu-card-footer">
+            <div class="menu-price"><span>₹</span>100</div>
+            <div class="veg-badge"></div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card reveal" style="transition-delay:0.2s">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600&q=80" alt="Paneer Tikka">
+        <div class="menu-card-body">
+          <div class="menu-card-tag">Tandoori · Starter</div>
+          <div class="menu-card-name">Paneer Tikka</div>
+          <div class="menu-card-desc">Marinated cottage cheese grilled in a tandoor to charred, smoky perfection</div>
+          <div class="menu-card-footer">
+            <div class="menu-price"><span>₹</span>350</div>
+            <div class="veg-badge"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="tab-panasian" class="tab-content">
+    <div class="menu-grid">
+      <div class="menu-card"><img class="menu-card-img" src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=600&q=80" alt="Noodles"><div class="menu-card-body"><div class="menu-card-tag">Pan Asian</div><div class="menu-card-name">Schezwan Noodles</div><div class="menu-card-desc">Wok-tossed noodles in fiery Schezwan sauce</div><div class="menu-card-footer"><div class="menu-price"><span>₹</span>290</div><div class="veg-badge"></div></div></div></div>
+      <div class="menu-card"><img class="menu-card-img" src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600&q=80" alt="Spring Roll"><div class="menu-card-body"><div class="menu-card-tag">Pan Asian · Starter</div><div class="menu-card-name">Spring Roll</div><div class="menu-card-desc">Crispy rolls stuffed with seasoned veggies</div><div class="menu-card-footer"><div class="menu-price"><span>₹</span>180</div><div class="veg-badge"></div></div></div></div>
+      <div class="menu-card"><img class="menu-card-img" src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600&q=80" alt="Manchurian"><div class="menu-card-body"><div class="menu-card-tag">Pan Asian</div><div class="menu-card-name">Veg Manchurian</div><div class="menu-card-desc">Fried veggie balls in a rich, savory manchurian sauce</div><div class="menu-card-footer"><div class="menu-price"><span>₹</span>260</div><div class="veg-badge"></div></div></div></div>
+    </div>
+  </div>
+
+  <div id="tab-indian" class="tab-content">
+    <div class="menu-grid">
+      <div class="menu-card"><img class="menu-card-img" src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&q=80" alt="Chole Bhature"><div class="menu-card-body"><div class="menu-card-tag">Indian Combo</div><div class="menu-card-name">Chole Bhature</div><div class="menu-card-desc">Spiced chickpea curry with fluffy deep-fried bhatura</div><div class="menu-card-footer"><div class="menu-price"><span>₹</span>280</div><div class="veg-badge"></div></div></div></div>
+      <div class="menu-card"><img class="menu-card-img" src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600&q=80" alt="Dal Makhani"><div class="menu-card-body"><div class="menu-card-tag">Indian Mains</div><div class="menu-card-name">Kadhai Paneer</div><div class="menu-card-desc">Paneer cooked in a wok with peppers and robust spices</div><div class="menu-card-footer"><div class="menu-price"><span>₹</span>380</div><div class="veg-badge"></div></div></div></div>
+      <div class="menu-card"><img class="menu-card-img" src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=600&q=80" alt="Biryani"><div class="menu-card-body"><div class="menu-card-tag">Breads &amp; Rice</div><div class="menu-card-name">Veg Dum Biryani</div><div class="menu-card-desc">Fragrant basmati rice layered with saffron-spiced vegetables</div><div class="menu-card-footer"><div class="menu-price"><span>₹</span>370</div><div class="veg-badge"></div></div></div></div>
+    </div>
+  </div>
+
+  <div id="tab-burgers" class="tab-content">
+    <div class="menu-grid">
+      <div class="menu-card"><img class="menu-card-img" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80" alt="Burger"><div class="menu-card-body"><div class="menu-card-tag">Burgers · Chef's Special</div><div class="menu-card-name">Cafe De Casa Burger</div><div class="menu-card-desc">Signature multi-layered burger, crafted daily by the chef</div><div class="menu-card-footer"><div class="menu-price"><span>₹</span>230</div><div class="veg-badge"></div></div></div></div>
+      <div class="menu-card"><img class="menu-card-img" src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=600&q=80" alt="Paneer Burger"><div class="menu-card-body"><div class="menu-card-tag">Burgers</div><div class="menu-card-name">Peri Peri Paneer Burger</div><div class="menu-card-desc">Grilled paneer with smoky peri peri sauce in a toasted bun</div><div class="menu-card-footer"><div class="menu-price"><span>₹</span>220</div><div class="veg-badge"></div></div></div></div>
+      <div class="menu-card"><img class="menu-card-img" src="https://images.unsplash.com/photo-1596956470007-2bf6095e7e16?w=600&q=80" alt="Toast"><div class="menu-card-body"><div class="menu-card-tag">Sandwiches</div><div class="menu-card-name">Chilli Garlic Toast</div><div class="menu-card-desc">Crispy toast slathered with spicy garlic butter blend</div><div class="menu-card-footer"><div class="menu-price"><span>₹</span>150</div><div class="veg-badge"></div></div></div></div>
+    </div>
+  </div>
+
+  <div id="tab-desserts" class="tab-content">
+    <div class="menu-grid">
+      <div class="menu-card"><img class="menu-card-img" src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=600&q=80" alt="Gulab Jamun"><div class="menu-card-body"><div class="menu-card-tag">Desserts · Classic</div><div class="menu-card-name">Gulab Jamun</div><div class="menu-card-desc">Warm, melt-in-mouth dumplings in fragrant sugar syrup</div><div class="menu-card-footer"><div class="menu-price"><span>₹</span>100</div><div class="veg-badge"></div></div></div></div>
+      <div class="menu-card"><img class="menu-card-img" src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80" alt="Brownie"><div class="menu-card-body"><div class="menu-card-tag">Desserts</div><div class="menu-card-name">Brownie with Ice Cream</div><div class="menu-card-desc">Warm fudge brownie crowned with a scoop of vanilla ice cream</div><div class="menu-card-footer"><div class="menu-price"><span>₹</span>240</div><div class="veg-badge"></div></div></div></div>
+      <div class="menu-card"><img class="menu-card-img" src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80" alt="Cardamom Cake"><div class="menu-card-body"><div class="menu-card-tag">Desserts · Baked</div><div class="menu-card-name">Cardamom Cake</div><div class="menu-card-desc">House-baked spiced cake with notes of elaichi and vanilla</div><div class="menu-card-footer"><div class="menu-price"><span>₹</span>85</div><div class="veg-badge"></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FULL MENU LISTING -->
+<section class="full-menu">
+  <div style="text-align:center; padding: 80px 0 60px;" class="reveal">
+    <span class="section-label">✦ Complete Menu</span>
+    <h2 class="section-title">All <em>Offerings</em></h2>
+    <div class="gold-line" style="margin: 24px auto;"></div>
+  </div>
+
+  <div class="menu-category reveal">
+    <div class="cat-title">Juices & Beverages</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><div><div class="item-name">Fruit Juice</div><div class="item-desc">Seasonal fresh fruit</div></div><div class="item-price">₹175</div></div>
+      <div class="menu-item"><div><div class="item-name">Watermelon/Pineapple Mix</div></div><div class="item-price">₹—</div></div>
+      <div class="menu-item"><div><div class="item-name">Power Punch</div><div class="item-desc">Pomegranate, Orange, Apple, Lemon</div></div><div class="item-price">₹175</div></div>
+      <div class="menu-item"><div><div class="item-name">Manhattan</div><div class="item-desc">Apple, Beetroot, Carrot, Ginger</div></div><div class="item-price">₹175</div></div>
+      <div class="menu-item"><div><div class="item-name">Green Glow</div><div class="item-desc">Cucumber, Spinach, Mint, Lemon, Ginger</div></div><div class="item-price">₹175</div></div>
+      <div class="menu-item"><div><div class="item-name">Immunity Booster</div><div class="item-desc">Orange, Carrot, Amla, Ginger</div></div><div class="item-price">₹175</div></div>
+      <div class="menu-item"><div><div class="item-name">Refresh & Revive</div><div class="item-desc">Watermelon, Mint, Lemon, Chia Seeds</div></div><div class="item-price">₹175</div></div>
+    </div>
+  </div>
+
+  <div class="menu-category reveal">
+    <div class="cat-title">Hot Beverages</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><div><div class="item-name">Masala Tea</div></div><div class="item-price">₹85</div></div>
+      <div class="menu-item"><div><div class="item-name">Cardamom Tea</div></div><div class="item-price">₹85</div></div>
+      <div class="menu-item"><div><div class="item-name">Ginger Tea</div></div><div class="item-price">₹85</div></div>
+      <div class="menu-item"><div><div class="item-name">Lemon Tea</div></div><div class="item-price">₹85</div></div>
+      <div class="menu-item"><div><div class="item-name">Green Tea</div></div><div class="item-price">₹85</div></div>
+      <div class="menu-item"><div><div class="item-name">Jasmine Tea</div></div><div class="item-price">₹170</div></div>
+      <div class="menu-item"><div><div class="item-name">Espresso</div></div><div class="item-price">₹170</div></div>
+      <div class="menu-item"><div><div class="item-name">Cappuccino</div></div><div class="item-price">₹170</div></div>
+      <div class="menu-item"><div><div class="item-name">Mocha</div></div><div class="item-price">₹170</div></div>
+      <div class="menu-item"><div><div class="item-name">Latte</div></div><div class="item-price">₹170</div></div>
+      <div class="menu-item"><div><div class="item-name">Hazelnut Latte</div></div><div class="item-price">₹178</div></div>
+      <div class="menu-item"><div><div class="item-name">Hot Chocolate</div></div><div class="item-price">₹178</div></div>
+    </div>
+  </div>
+
+  <div class="menu-category reveal">
+    <div class="cat-title">Pan Asian</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><div><div class="item-name">Crispy Corn</div></div><div class="item-price">₹260</div></div>
+      <div class="menu-item"><div><div class="item-name">Baby Corn Pepper</div></div><div class="item-price">₹240</div></div>
+      <div class="menu-item"><div><div class="item-name">Dragon Potato</div></div><div class="item-price">₹260</div></div>
+      <div class="menu-item"><div><div class="item-name">Honey Chilli Potato</div></div><div class="item-price">₹265</div></div>
+      <div class="menu-item"><div><div class="item-name">Spring Roll</div></div><div class="item-price">₹180</div></div>
+      <div class="menu-item"><div><div class="item-name">Veg Manchurian</div></div><div class="item-price">₹260</div></div>
+      <div class="menu-item"><div><div class="item-name">Veg Kolhapuri</div></div><div class="item-price">₹—</div></div>
+      <div class="menu-item"><div><div class="item-name">Fried Rice</div></div><div class="item-price">₹—</div></div>
+      <div class="menu-item"><div><div class="item-name">Burnt Garlic Fried Rice</div></div><div class="item-price">₹295</div></div>
+      <div class="menu-item"><div><div class="item-name">Schezwan Fried Rice</div></div><div class="item-price">₹—</div></div>
+      <div class="menu-item"><div><div class="item-name">Hakka Noodles</div></div><div class="item-price">₹—</div></div>
+      <div class="menu-item"><div><div class="item-name">Chilli Garlic Noodles</div></div><div class="item-price">₹—</div></div>
+      <div class="menu-item"><div><div class="item-name">Schezwan Noodles</div></div><div class="item-price">₹290</div></div>
+      <div class="menu-item"><div><div class="item-name">Singaporean Noodles</div></div><div class="item-price">₹—</div></div>
+      <div class="menu-item"><div><div class="item-name">Pan Fried Noodles with Garlic Sauce</div></div><div class="item-price">₹—</div></div>
+    </div>
+  </div>
+
+  <div class="menu-category reveal">
+    <div class="cat-title">Sandwiches & Burgers</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><div><div class="item-name">Chilli Garlic Toast</div></div><div class="item-price">₹150</div></div>
+      <div class="menu-item"><div><div class="item-name">Cheese Chilli Toast</div></div><div class="item-price">₹170</div></div>
+      <div class="menu-item"><div><div class="item-name">Bruschetta</div></div><div class="item-price">₹—</div></div>
+      <div class="menu-item"><div><div class="item-name">Avocado Toast</div></div><div class="item-price">₹230</div></div>
+      <div class="menu-item"><div><div class="item-name">Cheese Chutney Sandwich</div></div><div class="item-price">₹160</div></div>
+      <div class="menu-item"><div><div class="item-name">Corn Cheese Sandwich</div></div><div class="item-price">₹180</div></div>
+      <div class="menu-item"><div><div class="item-name">Masala Cheese Sandwich</div></div><div class="item-price">₹175</div></div>
+      <div class="menu-item"><div><div class="item-name">Veg Grilled Sandwich</div></div><div class="item-price">₹175</div></div>
+      <div class="menu-item"><div><div class="item-name">Four Cheese Sandwich</div></div><div class="item-price">₹185</div></div>
+      <div class="menu-item"><div><div class="item-name">Mexican Sandwich</div></div><div class="item-price">₹210</div></div>
+      <div class="menu-item"><div><div class="item-name">Schezwan Paneer Sandwich</div></div><div class="item-price">₹220</div></div>
+      <div class="menu-item"><div><div class="item-name">Peri Peri Paneer Sandwich</div></div><div class="item-price">₹220</div></div>
+      <div class="menu-item"><div><div class="item-name">Cheese Burst Sandwich</div></div><div class="item-price">₹230</div></div>
+      <div class="menu-item"><div><div class="item-name">Mumbai Masala Club Sandwich</div></div><div class="item-price">₹230</div></div>
+      <div class="menu-item"><div><div class="item-name">Couch Potato Burger</div></div><div class="item-price">₹180</div></div>
+      <div class="menu-item"><div><div class="item-name">Veggie Ultimate Paneer Burger</div></div><div class="item-price">₹210</div></div>
+      <div class="menu-item"><div><div class="item-name">Veggie Mexican Marvel Burger</div></div><div class="item-price">₹270</div></div>
+      <div class="menu-item"><div><div class="item-name">Quattro Four Cheese Burger</div></div><div class="item-price">₹210</div></div>
+      <div class="menu-item"><div><div class="item-name">Cafe de Casa Burger ✦ Chef's Special</div></div><div class="item-price">₹230</div></div>
+    </div>
+  </div>
+
+  <div class="menu-category reveal">
+    <div class="cat-title">Indian Combo</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><div><div class="item-name">Chole Bhature</div></div><div class="item-price">₹280</div></div>
+      <div class="menu-item"><div><div class="item-name">Pav Bhaji</div></div><div class="item-price">₹180</div></div>
+      <div class="menu-item"><div><div class="item-name">Cheese Pav Bhaji</div></div><div class="item-price">₹200</div></div>
+      <div class="menu-item"><div><div class="item-name">Rice & Curry Combo</div></div><div class="item-price">₹—</div></div>
+      <div class="menu-item"><div><div class="item-name">Meal Combo with Butter Paneer Masala</div></div><div class="item-price">₹450</div></div>
+      <div class="menu-item"><div><div class="item-name">Meal Combo with Paneer Tikka Masala</div></div><div class="item-price">₹450</div></div>
+      <div class="menu-item"><div><div class="item-name">Meal Combo with Kadhai Paneer Masala</div></div><div class="item-price">₹450</div></div>
+      <div class="menu-item"><div><div class="item-name">Meal Combo with Paneer Labadar</div></div><div class="item-price">₹450</div></div>
+      <div class="menu-item"><div><div class="item-name">Tandoori Paratha Platter (3 pcs.)</div></div><div class="item-price">₹—</div></div>
+    </div>
+  </div>
+
+  <div class="menu-category reveal">
+    <div class="cat-title">Chaat</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><div><div class="item-name">Pani Puri</div></div><div class="item-price">₹180</div></div>
+      <div class="menu-item"><div><div class="item-name">Sev Batata Puri</div></div><div class="item-price">₹130</div></div>
+      <div class="menu-item"><div><div class="item-name">Dahi Papdi Chaat</div></div><div class="item-price">₹130</div></div>
+      <div class="menu-item"><div><div class="item-name">Dahi Vada</div></div><div class="item-price">₹120</div></div>
+      <div class="menu-item"><div><div class="item-name">Bhel</div></div><div class="item-price">₹—</div></div>
+      <div class="menu-item"><div><div class="item-name">Aloo Tikki</div></div><div class="item-price">₹—</div></div>
+      <div class="menu-item"><div><div class="item-name">Aloo Pav</div></div><div class="item-price">₹165</div></div>
+      <div class="menu-item"><div><div class="item-name">Schezwan Vada Pav</div></div><div class="item-price">₹90</div></div>
+    </div>
+  </div>
+
+  <div class="menu-category reveal">
+    <div class="cat-title">Breads & Rice</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><div><div class="item-name">Tandoori Roti</div></div><div class="item-price">₹35</div></div>
+      <div class="menu-item"><div><div class="item-name">Missi Roti</div></div><div class="item-price">₹60</div></div>
+      <div class="menu-item"><div><div class="item-name">Laccha Paratha</div></div><div class="item-price">₹60</div></div>
+      <div class="menu-item"><div><div class="item-name">Pudina Paratha</div></div><div class="item-price">₹65</div></div>
+      <div class="menu-item"><div><div class="item-name">Chef's Special Paratha</div></div><div class="item-price">₹100</div></div>
+      <div class="menu-item"><div><div class="item-name">Butter Naan</div></div><div class="item-price">₹60</div></div>
+      <div class="menu-item"><div><div class="item-name">Chilli Naan</div></div><div class="item-price">₹65</div></div>
+      <div class="menu-item"><div><div class="item-name">Garlic Naan</div></div><div class="item-price">₹75</div></div>
+      <div class="menu-item"><div><div class="item-name">Cheese Garlic Naan</div></div><div class="item-price">₹100</div></div>
+      <div class="menu-item"><div><div class="item-name">Jeera Rice</div></div><div class="item-price">₹250</div></div>
+      <div class="menu-item"><div><div class="item-name">Green Peas Pulao</div></div><div class="item-price">₹270</div></div>
+      <div class="menu-item"><div><div class="item-name">Butter Khichdi</div></div><div class="item-price">₹300</div></div>
+      <div class="menu-item"><div><div class="item-name">Veg Dum Biryani</div></div><div class="item-price">₹370</div></div>
+      <div class="menu-item"><div><div class="item-name">Paneer Tikka Biryani</div></div><div class="item-price">₹380</div></div>
+      <div class="menu-item"><div><div class="item-name">Soya Chaap Biryani</div></div><div class="item-price">₹380</div></div>
+    </div>
+  </div>
+
+  <div class="menu-category reveal">
+    <div class="cat-title">Desserts</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><div><div class="item-name">Gulab Jamun</div></div><div class="item-price">₹100</div></div>
+      <div class="menu-item"><div><div class="item-name">Shahi Tukda</div></div><div class="item-price">₹125</div></div>
+      <div class="menu-item"><div><div class="item-name">Kesariya Rabdi</div></div><div class="item-price">₹125</div></div>
+      <div class="menu-item"><div><div class="item-name">Ice Cream</div></div><div class="item-price">₹—</div></div>
+      <div class="menu-item"><div><div class="item-name">Brownie with Ice Cream</div><div class="item-desc">Vanilla Ice Cream topped</div></div><div class="item-price">₹240</div></div>
+      <div class="menu-item"><div><div class="item-name">Hot Fudge Sundae</div><div class="item-desc">With Whipped Cream, Almonds & Cherry</div></div><div class="item-price">₹280</div></div>
+      <div class="menu-item"><div><div class="item-name">Cardamom Cake</div></div><div class="item-price">₹85</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="gallery-header reveal">
+    <span class="section-label">✦ Moments at Casa</span>
+    <h2 class="section-title">The <em>Atmosphere</em></h2>
+    <div class="gold-line" style="margin: 24px auto;"></div>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gallery-item tall">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="ambience">
+      <div class="gallery-overlay"><span class="gallery-label">Our Ambience</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600&q=80" alt="food">
+      <div class="gallery-overlay"><span class="gallery-label">House Specials</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=600&q=80" alt="pizza">
+      <div class="gallery-overlay"><span class="gallery-label">Fresh Plates</span></div>
+    </div>
+    <div class="gallery-item wide">
+      <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800&q=80" alt="cafe">
+      <div class="gallery-overlay"><span class="gallery-label">The Casa Experience</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=80" alt="drinks">
+      <div class="gallery-overlay"><span class="gallery-label">Beverages</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&q=80" alt="chai">
+      <div class="gallery-overlay"><span class="gallery-label">Desserts</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600&q=80" alt="wraps">
+      <div class="gallery-overlay"><span class="gallery-label">Starters</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="testimonials-header reveal">
+    <span class="section-label">✦ Guest Reviews</span>
+    <h2 class="section-title">What <em>People</em> Say</h2>
+    <div class="gold-line" style="margin: 24px auto;"></div>
+  </div>
+  <div class="reviews-track reveal">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"The ambience is just stunning. Came for a date night and left absolutely blown away by the food and the vibe. Cafe De Casa is now our go-to in Indore."</p>
+      <div class="review-author">Priya S. — Google Review</div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Best Burnt Garlic Fried Rice I've had in Indore. Everything on the Pan Asian menu is exceptional. Will definitely keep coming back for more!"</p>
+      <div class="review-author">Rohan M. — Zomato Review</div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"The Cafe De Casa burger is unreal. And the desserts — the brownie sundae is to die for. Great service, beautiful interiors, perfect for every occasion."</p>
+      <div class="review-author">Anjali K. — Swiggy Review</div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Came here with my family for Sunday brunch. The Chole Bhature and Paneer Tikka were absolutely divine. Highly recommend Cafe De Casa to everyone in Vijay Nagar."</p>
+      <div class="review-author">Vikram P. — Google Review</div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"The hot beverages selection is brilliant. Their masala chai hits different. Very cozy place with warm staff. A true gem in Indore's cafe scene."</p>
+      <div class="review-author">Neeha D. — Dineout Review</div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE / VISIT -->
+<section class="experience" id="visit">
+  <div class="exp-left reveal-left">
+    <span class="section-label">✦ Find Us</span>
+    <h2 class="section-title">Visit <em>Casa</em></h2>
+    <div class="gold-line"></div>
+    <div class="info-cards">
+      <div class="info-card">
+        <div class="info-icon">📍</div>
+        <div>
+          <div class="info-card-title">Location</div>
+          <div class="info-card-text">Vijay Nagar, Part II, Scheme 78<br>Vijay Nagar, Indore, MP 452010</div>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">📞</div>
+        <div>
+          <div class="info-card-title">Phone</div>
+          <div class="info-card-text"><a href="tel:09926794001">+91 99267 94001</a></div>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">🕐</div>
+        <div>
+          <div class="info-card-title">Hours</div>
+          <div class="info-card-text">Open Daily · 11:00 AM – 11:00 PM</div>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">🍽</div>
+        <div>
+          <div class="info-card-title">Order Online</div>
+          <div class="info-card-text">
+            <a href="https://zomato.com" target="_blank">Zomato</a> &nbsp;·&nbsp;
+            <a href="https://swiggy.com" target="_blank">Swiggy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="exp-right reveal-right">
+    <div class="map-overlay-frame">
+      <iframe class="map-frame"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3679.8!2d75.8892!3d22.7411!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fd0b0adb3d9b%3A0xf2e18e3a456789!2sCafe%20De%20Casa%2C%20Vijay%20Nagar%2C%20Indore!5e0!3m2!1sen!2sin!4v1"
+        allowfullscreen="" loading="lazy"></iframe>
+    </div>
+    <div class="reserve-box">
+      <div class="reserve-title">Reserve Your Table</div>
+      <div class="reserve-subtitle">Book instantly through your preferred platform</div>
+      <div class="reserve-btns">
+        <a href="https://zomato.com" target="_blank" class="reserve-btn zomato">Zomato</a>
+        <a href="https://swiggy.com" target="_blank" class="reserve-btn swiggy">Swiggy</a>
+        <a href="https://eazydiner.com" target="_blank" class="reserve-btn eazy">EazyDiner</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="logo">Cafe De Casa</span>
+      <p>A home away from home in the heart of Vijay Nagar, Indore. Serving Pan Asian, Indian, and fusion cuisine with a touch of warmth and elegance.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigate</div>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#visit">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Cuisine</div>
+      <ul class="footer-links">
+        <li><a href="#menu">Pan Asian</a></li>
+        <li><a href="#menu">Indian Combo</a></li>
+        <li><a href="#menu">Sandwiches & Burgers</a></li>
+        <li><a href="#menu">Desserts</a></li>
+        <li><a href="#menu">Beverages</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Order & Book</div>
+      <ul class="footer-links">
+        <li><a href="https://zomato.com" target="_blank">Zomato</a></li>
+        <li><a href="https://swiggy.com" target="_blank">Swiggy</a></li>
+        <li><a href="https://eazydiner.com" target="_blank">EazyDiner</a></li>
+        <li><a href="tel:09926794001">Call Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Cafe De Casa, Indore. All rights reserved.</span>
+    <span>Crafted with <span>♥</span> in Indore</span>
+  </div>
+</footer>
+
+<script src="script.js">
+  
+</script>
+</body>
+</html>
